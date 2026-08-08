@@ -7,7 +7,7 @@ on: [push, workflow_dispatch]
 env:
   RESOURCE-GROUP: rg-eshoponweb
   LOCATION: eastus
-  TEMPLATE-FILE: infra/webapp.bicep
+  #TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: e17431ae-11da-45d0-977d-f9844d0fd939
   WEBAPP-NAME: eshoponweb-webapp64032292
 
